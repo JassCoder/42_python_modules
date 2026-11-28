@@ -101,17 +101,24 @@ def main() -> None:
     )
 
     print("Space Mission Crew Validation")
-    print("=" * 40)
+    print("=" * 41)
     print("Valid mission created:")
     print(f"Mission: {mission.mission_name}")
+    print(f"ID: {mission.mission_id}")
     print(f"Destination: {mission.destination}")
     print(f"Duration: {mission.duration_days} days")
+    print(f"Budget: ${mission.budget_millions}M")
     print(f"Crew size: {len(mission.crew)}")
+    print("Crew members:")
 
     for member in mission.crew:
-        print(f"- {member.name} ({member.rank.value})")
+        print(
+            f"- {member.name} ({member.rank.value}) - "
+            f"{member.specialization}"
+        )
 
-    print("=" * 40)
+    print()
+    print("=" * 41)
     print("Expected validation error:")
 
     try:

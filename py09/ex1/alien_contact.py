@@ -1,4 +1,3 @@
-
 from datetime import datetime
 from enum import Enum
 
@@ -73,6 +72,7 @@ def main() -> None:
     print(f"Witnesses: {contact.witness_count}")
     print(f"Message: '{contact.message_received}'")
 
+    print()
     print("=" * 38)
     print("Expected validation error:")
 
